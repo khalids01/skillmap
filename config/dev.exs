@@ -3,8 +3,8 @@ config :ash, policies: [show_policy_breakdowns?: true]
 
 # Configure your database
 config :skillmap, Skillmap.Repo,
-  username: "postgres",
-  password: "postgres",
+  username: "root",
+  password: "admin",
   hostname: "localhost",
   database: "skillmap_dev",
   stacktrace: true,

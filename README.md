@@ -1,18 +1,118 @@
-# Skillmap
+Skillmap (WIP)
 
-To start your Phoenix server:
+Skillmap is a developer skill assessment and mapping platform for JavaScript / TypeScript.
+It evaluates whether a developer is actually skilled at their claimed level, identifies knowledge gaps, and maps them to a clear competency level.
 
-* Run `mix setup` to install and setup dependencies
-* Start Phoenix endpoint with `mix phx.server` or inside IEx with `iex -S mix phx.server`
+Interview-style questions are included, but the goal is broader than interviews:
+truth-checking skills, depth, and completeness — similar to getcracked.io, but focused on JS/TS.
 
-Now you can visit [`localhost:4000`](http://localhost:4000) from your browser.
+Built with Elixir, Phoenix, Ash Framework, PostgreSQL, and a lightweight Phoenix UI.
 
-Ready to run in production? Please [check our deployment guides](https://hexdocs.pm/phoenix/deployment.html).
+What Skillmap Does
 
-## Learn more
+Determines a developer’s real skill level
 
-* Official website: https://www.phoenixframework.org/
-* Guides: https://hexdocs.pm/phoenix/overview.html
-* Docs: https://hexdocs.pm/phoenix
-* Forum: https://elixirforum.com/c/phoenix-forum
-* Source: https://github.com/phoenixframework/phoenix
+Detects missing fundamentals they should already know
+
+Surfaces false confidence / shallow knowledge
+
+Maps skills to levels (junior → mid → senior)
+
+Core Capabilities (Planned)
+
+Skill assessment for JS / TS (later: Python, Elixir)
+
+Structured question sets:
+
+fundamentals
+
+advanced concepts
+
+real-world edge cases
+
+Practical tasks:
+
+debugging
+
+refactoring
+
+API design
+
+performance & correctness
+
+Skill map output:
+
+current level
+
+weak vs strong areas
+
+“you should already know this” flags
+
+Optional interview-mode:
+
+role-based question filtering
+
+resume / job description alignment
+
+Tech Stack
+
+Elixir
+
+Phoenix
+
+Ash Framework
+
+PostgreSQL
+
+Mishka UI (or similar Phoenix component library)
+
+Domain Model (Draft)
+
+User
+
+Assessment
+
+SkillMap
+
+Skill (topic, depth, expectations)
+
+Question
+
+Task
+
+Attempt
+
+Level (junior / mid / senior)
+
+Local Setup
+git clone <repo-url>
+cd skillmap
+
+mix deps.get
+mix ecto.create
+mix ecto.migrate
+mix phx.server
+
+
+Runs at http://localhost:4000
+
+Roadmap
+
+ JS/TS skill taxonomy
+
+ Level definitions (expectations per level)
+
+ Assessment engine (rules-first)
+
+ Skill gap detection
+
+ Interview-mode
+
+ Python & Elixir tracks
+
+Philosophy
+
+Skillmap is not about “passing interviews.”
+It’s about answering one question honestly:
+
+Does this developer actually know what they think they know?
