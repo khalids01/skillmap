@@ -1,0 +1,232 @@
+<.jumbotron variant="transparent" class="relative pt-24 pb-16 overflow-hidden">
+  <div class="absolute inset-0 z-0 overflow-hidden pointer-events-none" aria-hidden="true">
+    <div class="absolute -top-[10%] -left-[10%] w-[40%] h-[40%] bg-primary/20 rounded-full blur-[120px] opacity-40 animate-pulse" />
+    <div class="absolute top-[20%] -right-[10%] w-[35%] h-[35%] bg-secondary/20 rounded-full blur-[120px] opacity-30 animate-pulse [animation-delay:2s]" />
+  </div>
+
+  <div class="relative z-10 space-y-8 text-center max-w-4xl mx-auto">
+    <.badge
+      variant="outline"
+      color="primary"
+      size="small"
+      rounded="large"
+      class="px-4 py-1.5 uppercase font-bold tracking-widest animate-fade-in"
+    >
+      Skillmap · JS/TS Intelligence
+    </.badge>
+
+    <.h1 class="text-5xl md:text-7xl font-extrabold tracking-tight text-balance leading-[1.1]">
+      Truth-check JS/TS skill claims and
+      <span class="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
+        map the gaps
+      </span>
+      that matter.
+    </.h1>
+
+    <.p size="large" class="text-base-content/70 max-w-2xl mx-auto leading-relaxed">
+      The developer skill assessment platform that goes beyond interviews. We measure what people really know, expose fragile knowledge, and translate it into shared confidence.
+    </.p>
+
+    <.flex justify="center" gap="medium" class="pt-4">
+      <.button_link
+        href="#capabilities"
+        variant="default"
+        color="primary"
+        size="extra_large"
+        rounded="full"
+        class="px-8 shadow-lg shadow-primary/25 hover:shadow-primary/40 transition-all hover:scale-105"
+      >
+        Preview Capability Map
+      </.button_link>
+      <.button_link
+        href="#roadmap"
+        variant="outline"
+        color="primary"
+        size="extra_large"
+        rounded="full"
+        class="px-8 backdrop-blur-sm transition-all hover:bg-primary/5 hover:scale-105"
+      >
+        Roadmap Highlights
+      </.button_link>
+    </.flex>
+
+    <.grid cols="one" class="sm:grid-cols-3 pt-12 gap-8 max-w-5xl mx-auto">
+      <div class="group p-6 rounded-3xl border border-base-200 bg-base-100/50 backdrop-blur-md transition-all hover:border-primary/30 hover:shadow-xl hover:-translate-y-1">
+        <.icon name="hero-magnifying-glass" class="size-8 text-primary mb-4" />
+        <p class="font-bold text-sm text-base-content">Determine real skill level</p>
+      </div>
+      <div class="group p-6 rounded-3xl border border-base-200 bg-base-100/50 backdrop-blur-md transition-all hover:border-primary/30 hover:shadow-xl hover:-translate-y-1">
+        <.icon name="hero-shield-check" class="size-8 text-primary mb-4" />
+        <p class="font-bold text-sm text-base-content">Detect missing fundamentals</p>
+      </div>
+      <div class="group p-6 rounded-3xl border border-base-200 bg-base-100/50 backdrop-blur-md transition-all hover:border-primary/30 hover:shadow-xl hover:-translate-y-1">
+        <.icon name="hero-map" class="size-8 text-primary mb-4" />
+        <p class="font-bold text-sm text-base-content">Map from Junior to Senior</p>
+      </div>
+    </.grid>
+  </div>
+</.jumbotron>
+
+<section id="why" class="py-24 max-w-6xl mx-auto">
+  <div class="text-center mb-16 space-y-4">
+    <.badge variant="transparent" color="primary" class="font-bold tracking-[0.2em] uppercase">
+      What Skillmap Does
+    </.badge>
+    <.h2 class="text-4xl font-bold tracking-tight">Instead of guessing, use proof.</.h2>
+    <.p class="max-w-2xl mx-auto text-base-content/60">
+      Designed for teams, coaches, and hiring leads who love JS/TS. We pair structured assessments with narrative insights to reveal depth beyond keywords.
+    </.p>
+  </div>
+
+  <.grid cols="one" class="md:grid-cols-3 gap-8">
+    <.card
+      variant="base"
+      rounded="extra_large"
+      class="border-base-200 hover:border-primary/40 transition-colors group"
+    >
+      <.card_content padding="large" space="medium">
+        <.badge variant="shadow" color="primary" rounded="small">Evaluation</.badge>
+        <.h3 class="text-xl font-bold">Real Skill Assessment</.h3>
+        <.p class="text-sm text-base-content/60 leading-relaxed">
+          Layered question sets and live tasks reveal whether somebody has depth or just memorized keywords.
+        </.p>
+      </.card_content>
+    </.card>
+
+    <.card
+      variant="base"
+      rounded="extra_large"
+      class="border-base-200 hover:border-primary/40 transition-colors"
+    >
+      <.card_content padding="large" space="medium">
+        <.badge variant="shadow" color="secondary" rounded="small">Signals</.badge>
+        <.h3 class="text-xl font-bold">Knowledge Gaps</.h3>
+        <.p class="text-sm text-base-content/60 leading-relaxed">
+          Highlighting the knowledge gaps people should have already filled keeps teams honest before promotions or hires.
+        </.p>
+      </.card_content>
+    </.card>
+
+    <.card
+      variant="base"
+      rounded="extra_large"
+      class="border-base-200 hover:border-primary/40 transition-colors"
+    >
+      <.card_content padding="large" space="medium">
+        <.badge variant="shadow" color="info" rounded="small">Mapping</.badge>
+        <.h3 class="text-xl font-bold">Path to Mastery</.h3>
+        <.p class="text-sm text-base-content/60 leading-relaxed">
+          Every evaluation feeds a transparent map from junior → mid → senior so progress is measurable.
+        </.p>
+      </.card_content>
+    </.card>
+  </.grid>
+</section>
+
+<section
+  id="capabilities"
+  class="py-24 bg-base-200/30 rounded-[3rem] px-8 max-w-6xl mx-auto border border-base-200/50"
+>
+  <.flex justify="between" align="end" class="mb-12 gap-8">
+    <div class="space-y-4">
+      <.badge variant="transparent" color="secondary" class="font-bold tracking-[0.2em] uppercase">
+        Core Capabilities
+      </.badge>
+      <.h2 class="text-4xl font-bold tracking-tight">Structured coverage for JS/TS mastery</.h2>
+    </div>
+    <.button_link
+      href="#"
+      variant="outline"
+      color="natural"
+      size="medium"
+      rounded="full"
+      class="shrink-0"
+    >
+      Explore taxonomy →
+    </.button_link>
+  </.flex>
+
+  <.grid cols="one" class="md:grid-cols-3 gap-8">
+    <div class="bg-base-100 p-8 rounded-3xl border border-base-200 shadow-sm space-y-4">
+      <p class="font-bold text-primary">Structured question sets</p>
+      <p class="text-sm text-base-content/60 leading-relaxed">
+        Fundamentals, advanced concepts, and edge-case prompts create a layered assessment path.
+      </p>
+      <div class="flex flex-wrap gap-2 pt-2">
+        <.badge variant="outline" size="extra_small">Fundamentals</.badge>
+        <.badge variant="outline" size="extra_small">Advanced</.badge>
+        <.badge variant="outline" size="extra_small">Edge Cases</.badge>
+      </div>
+    </div>
+
+    <div class="bg-base-100 p-8 rounded-3xl border border-base-200 shadow-sm space-y-4">
+      <p class="font-bold text-primary">Practical tasks</p>
+      <p class="text-sm text-base-content/60 leading-relaxed">
+        Debugging, refactoring, API design, and performance challenges show how developers behave with real code.
+      </p>
+      <div class="flex flex-wrap gap-2 pt-2">
+        <.badge variant="outline" size="extra_small">Debug</.badge>
+        <.badge variant="outline" size="extra_small">Refactor</.badge>
+        <.badge variant="outline" size="extra_small">API</.badge>
+      </div>
+    </div>
+
+    <div class="bg-base-100 p-8 rounded-3xl border border-base-200 shadow-sm space-y-4">
+      <p class="font-bold text-primary">Skill map output</p>
+      <p class="text-sm text-base-content/60 leading-relaxed">
+        Current level, strength vs weakness, and “you should already know this” flags give guidance and narrative context.
+      </p>
+      <div class="flex flex-wrap gap-2 pt-2">
+        <.badge variant="outline" size="extra_small">Charts</.badge>
+        <.badge variant="outline" size="extra_small">Flags</.badge>
+        <.badge variant="outline" size="extra_small">Reports</.badge>
+      </div>
+    </div>
+  </.grid>
+</section>
+
+<section id="roadmap" class="py-24 max-w-6xl mx-auto">
+  <div class="text-center mb-16 space-y-4">
+    <.badge variant="transparent" color="info" class="font-bold tracking-[0.2em] uppercase">
+      Roadmap
+    </.badge>
+    <.h2 class="text-4xl font-bold tracking-tight">Next data pours</.h2>
+  </div>
+
+  <.grid cols="one" class="sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div
+      :for={
+        item <- [
+          {"JS/TS taxonomy",
+           "The truth about core, advanced, and edge-case JS/TS knowledge levels."},
+          {"Level definitions", "Concrete expectations for junior, mid, and senior levels."},
+          {"Assessment engine", "Rules-first scoring, live tasks, and skill gap detection."},
+          {"Interview-mode",
+           "Role-based filtering, resume alignment, and structured question flows."},
+          {"Python & Elixir tracks",
+           "Expanding the mapping to other languages with the same philosophy."},
+          {"Skill gap detection", "Signals and suggestions for what to learn next."}
+        ]
+      }
+      class="p-6 rounded-2xl border border-base-200 bg-base-100 hover:bg-base-200/50 transition-all cursor-default"
+    >
+      <h4 class="font-bold mb-2">{elem(item, 0)}</h4>
+      <p class="text-sm text-base-content/60">{elem(item, 1)}</p>
+    </div>
+  </.grid>
+</section>
+
+<section
+  id="philosophy"
+  class="py-24 mb-24 max-w-4xl mx-auto text-center space-y-8 bg-gradient-to-b from-primary/5 to-transparent rounded-[3rem] border border-primary/10"
+>
+  <.badge variant="transparent" color="primary" class="font-bold tracking-[0.2em] uppercase">
+    Philosophy
+  </.badge>
+  <.h2 class="text-4xl md:text-5xl font-extrabold tracking-tight max-w-3xl mx-auto">
+    It’s not about passing interviews.
+  </.h2>
+  <.p size="large" class="text-base-content/70 leading-relaxed">
+    Skillmap exists to answer one honest question: does this developer actually know what they think they know? No gamified metrics, just rigorous assessments, gap-aware maps, and a focus on building trust in every skill claim.
+  </.p>
+</section>

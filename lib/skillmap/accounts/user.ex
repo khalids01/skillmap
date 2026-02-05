@@ -82,6 +82,11 @@ defmodule Skillmap.Accounts.User do
       end
     end
 
+    update :update_self do
+      accept [:email]
+      change {AshAuthentication.Strategy.MagicLink.SignInChange, []}
+    end
+
     action :request_magic_link do
       argument :email, :ci_string do
         allow_nil? false
@@ -95,6 +100,21 @@ defmodule Skillmap.Accounts.User do
     bypass AshAuthentication.Checks.AshAuthenticationInteraction do
       authorize_if always()
     end
+
+    # Admins can do anything
+    policy always() do
+      authorize_if actor_attribute_equals(:role, :admin)
+    end
+
+    policy action_type(:read) do
+      description "Users can read themselves."
+      authorize_if relates_to_actor_via(:id)
+    end
+
+    policy action :update_self do
+      description "Users can update there on data."
+      authorize_if relates_to_actor_via(:id)
+    end
   end
 
   attributes do
@@ -103,6 +123,12 @@ defmodule Skillmap.Accounts.User do
     attribute :email, :ci_string do
       allow_nil? false
       public? true
+    end
+
+    attribute :role, Skillmap.Accounts.User.Role do
+      allow_nil? false
+      public? true
+      default fn -> :user end
     end
   end
 

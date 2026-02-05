@@ -10,9 +10,15 @@ defmodule SkillmapWeb.Router do
     plug :fetch_session
     plug :fetch_live_flash
     plug :put_root_layout, html: {SkillmapWeb.Layouts, :root}
+    plug :put_layout, html: {SkillmapWeb.Layouts, :app}
     plug :protect_from_forgery
     plug :put_secure_browser_headers
     plug :load_from_session
+    plug :assign_current_user
+  end
+
+  defp assign_current_user(conn, _opts) do
+    assign(conn, :current_user, conn.assigns[:user])
   end
 
   pipeline :api do
